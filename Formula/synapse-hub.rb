@@ -5,30 +5,30 @@
 class SynapseHub < Formula
   desc "Enterprise AI Agent QA Hub: 52 Skills, 11 DoD Quality Gates, SARIF & MCP"
   homepage "https://teevee98.github.io/Synapse-Hub/"
-  version "7.0.0"
+  version "7.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.0.0/synapse-macos-arm64"
-      sha256 "389d265e282b1cbd9a03b142ed572e2cc790fa71143dba46b01ac335dce77c09"
+      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.1.0/synapse-macos-arm64"
+      sha256 "651401ffb9390d7c87f0f1bede0da71d160da18a3d25df17f6d59e2349b8cb32"
     end
 
     on_intel do
-      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.0.0/synapse-macos-x64"
-      sha256 "68481bf2ab9b06852c1960f50255a6789d6307bde2e3bdcc8d506837a7ca8060"
+      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.1.0/synapse-macos-x64"
+      sha256 "655938fdaeb89c5477f871d8392c9e4110c2323ae3970c3b77644d29ae0ebfee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.0.0/synapse-linux-arm64"
-      sha256 "01a7fa9aaf7308542b08c81226c312c4855893f5b2a07244be8389380073fdd2"
+      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.1.0/synapse-linux-arm64"
+      sha256 "f7ebd0fa88fc4a820a85755172343a9eb2612a5b2dd9e3221eea75f9ec51b50f"
     end
 
     on_intel do
-      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.0.0/synapse-linux-x64"
-      sha256 "68528301bc8eda8bea363ce30335ef947a218b683bd1c860a19dfed5a5dea232"
+      url "https://github.com/TeeVee98/Synapse-Hub/releases/download/v7.1.0/synapse-linux-x64"
+      sha256 "609adbed60b30374267c23f73271cc7b3d06f0f4a41565976f7763b079ba6722"
     end
   end
 
